@@ -16,7 +16,7 @@ config INPUT
 config ZMK_MOUSE
     default y
 
-// 追加部分
+
 config ZMK_POINTING
     default y
 config IQS7211E
