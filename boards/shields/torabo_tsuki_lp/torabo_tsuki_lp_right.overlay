@@ -1,6 +1,7 @@
 #include "torabo_tsuki_lp.dtsi"
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
+#include <zephyr/dt-bindings/i2c/i2c.h>
 
 /* --- 追加: 加速度と慣性モジュールのヘッダーインクルード --- */
 #include <dt-bindings/zmk/pointing.h>
