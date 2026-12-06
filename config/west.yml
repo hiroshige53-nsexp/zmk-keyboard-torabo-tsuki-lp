@@ -45,5 +45,9 @@ manifest:
     - name: zmk-input-inertia
       remote: hiroshige53-nsexp
       revision: main
+    #右トラックパッド  
+    - name: zmk-driver-iqs7211e
+      remote: sekigon-gonnoc
+      
   self:
     path: config
