@@ -141,10 +141,10 @@
         irq-gpios = <&gpio0 31 GPIO_PULL_UP>;
         power-gpios = <&gpio0 24 (GPIO_ACTIVE_HIGH | NRF_GPIO_DRIVE_H1)>;
         /* 左手側と同様にミニトラックパッドの初期化や横反転を使う場合は必要に応じて追加 */
-        /* init-symbol = "mini_trackpad_iqs7211e_init"; */
-        /* init-length = <217>; */
-        /* scroller-mode; */
-        /* h-invert; */
+        init-symbol = "mini_trackpad_iqs7211e_init";
+        init-length = <217>;
+        scroller-mode;
+        h-invert;
     };
 };
 
